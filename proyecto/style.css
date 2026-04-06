@@ -1,0 +1,143 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{background-color:#BBC8FC;
+  font-family: "Oswald", sans-serif;
+ }
+ .clik{
+    text-decoration:none;
+    background-color: blueviolet;
+    color:rgb(252, 253, 253);
+    padding: 12px 12px 12px 12px;
+    border-radius: 15px;
+}
+ h1{
+      text-align:center;
+  margin:0px; 
+  flex:1;
+  font-size:100px;
+ }
+.carro{ 
+  display:flex;
+  justify-content:center; 
+
+}
+.img-clasicos{
+    width:575px;
+    display:flex;
+    height:600px;
+}
+.conte-clasico{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+h2{
+  text-align:center;
+  margin:0px; 
+  flex:1;
+  font-size:100px;
+  
+}
+.conte-clasico img{
+     width:575px;
+    height:600px;
+}
+.img-deportivo{
+   width:575px;
+    display:flex;
+    height:600px; 
+    margin:20px;
+}
+.conte-deportivo{
+   display:flex;
+    align-items:center;
+    gap:10px; 
+} 
+.img-autos{
+    display:flex;
+    align-items:center;
+    width:600px;
+    height:600px; 
+    margin:20px;
+}
+
+
+.conte_porsche{
+    display:flex;
+    align-items:center;
+    gap:10px; 
+}
+.Porsche{
+  text-align:center;
+  margin:0px; 
+  flex:1;
+  font-size:50px;
+  background-color: rgb(119, 114, 115);
+}
+.conte_porsche{
+    background-color: rgb(119, 114, 115);
+}
+.Porschetxt{
+     background-color: rgb(119, 114, 115);
+}
+.por{
+   display:flex;
+   flex-direction: column; 
+}
+
+
+.conte_BMW{
+    background-color: crimson;
+    display:flex;
+    align-items:center;
+    gap:10px; 
+}
+.BMW{
+  text-align:center;
+  margin:0px; 
+  flex:1;
+  font-size:50px;
+}
+.BMWtxt{
+   background-color: crimson;
+    display: flex;
+    flex-direction:column ; 
+}
+.txtBMW{
+    background-color: crimson;
+    font-size: 50px;
+}
+
+.conte_mustang{
+    background-color: rgba(49, 3, 156, 0.219);
+    display:flex;
+    align-items:center;
+    gap:10px; 
+}
+.fordtxt{
+   background-color: rgba(49, 3, 156, 0.219);
+    display: flex;
+    flex-direction:column ;
+}
+.Mustang{
+    background-color: rgba(49, 3, 156, 0.219);
+    font-size: 50px;
+}
+
+
+.conte_ferrari{
+    background-color: rgb(66, 66, 66);
+    display:flex;
+    align-items:center;
+    gap:10px; 
+}
+.Ferraritxt{
+    background-color: rgb(66, 66, 66);
+     display: flex;
+    flex-direction:column ;
+}
+.txtFerrari{
+    background-color: rgb(66, 66, 66);
+    font-size: 50px;
+}
